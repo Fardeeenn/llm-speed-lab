@@ -1,0 +1,6 @@
+[
+  {"id": 1, "difficulty": "easy", "prompt": "What is the capital of Japan?"},
+  {"id": 2, "difficulty": "easy", "prompt": "Explain HTTP in one short sentence."},
+  {"id": 3, "difficulty": "hard", "prompt": "A bat and a ball cost $1.10 total. The bat costs $1.00 more than the ball. How much does the ball cost? Show one-line reasoning."},
+  {"id": 4, "difficulty": "hard", "prompt": "Write a 3-line Python function that reverses a list without using reversed() or slicing."}
+]
