@@ -1,3 +1,5 @@
+#(Phase 1): Prints tokens live to the screen for a quick one-off check.
+
 import json
 import time
 import requests
